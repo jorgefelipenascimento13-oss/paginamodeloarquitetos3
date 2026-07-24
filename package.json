@@ -1,0 +1,11 @@
+{
+  "name": "simone-melo-site",
+  "version": "1.0.0",
+  "description": "Landing page de Arquitetura",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.114.0"
+  }
+}
